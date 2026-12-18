@@ -1,0 +1,6 @@
+interface:
+  display_name: "Plan Missing API Writes"
+  short_description: "Plan a write that completes an existing integration"
+  default_prompt: "Use $plan-missing-api-writes to help me with this question. Our app reads orders through the official API. How can we attach documents without leaving the app?"
+policy:
+  allow_implicit_invocation: true

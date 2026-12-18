@@ -1,19 +1,47 @@
 # Supergood Plugin
 
-Turn recurring actions behind a login into a suite of automatically maintained RESTful APIs and MCP tools. [Supergood](https://supergood.ai) helps teams work with enterprise SaaS, web portals and Windows desktop apps when the vendor API is missing or lacks a required read or write.
+Describe a task you do behind a login. Your agent can check the official API, connector or export, identify any missing read or write and suggest how to verify the result. You can assess a task without a Supergood account.
 
-This is the official Supergood plugin for Codex, Claude Code and Cursor. Each client uses the same four skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). The repository also includes an [Open Plugins manifest](.plugin/plugin.json).
+[Supergood](https://supergood.ai) generates and automatically maintains documented REST APIs and MCP tools for authorized work in enterprise software, web portals and Windows apps.
+
+The official plugin for Codex, Claude Code and Cursor includes 16 skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). You can [install a single skill](#individual-skills) or [install the plugin](#installation). The repository includes an [Open Plugins manifest](.plugin/plugin.json).
 
 ## Included skills
 
+Start with [portal-to-api](skills/portal-to-api/SKILL.md) if you’re unsure which skill fits. The prompts below are examples. Describe your actual task in your own words.
+
+### Assess a task
+
 | Skill | Try asking |
 | --- | --- |
-| [replace-browser-automation-with-apis](skills/replace-browser-automation-with-apis/SKILL.md) | Our voice agent leaves callers waiting while a browser script clicks through our scheduling portal. Can it check live availability and book an appointment during the call? |
-| [portal-to-api](skills/portal-to-api/SKILL.md) | We can read orders from our ERP, but enter tracking numbers by hand. Could an agent do that through an API? |
-| [request-access](skills/request-access/SKILL.md) | Help me apply for Supergood to download utility statements. Show me the request before you send it. |
-| [supergood-mcp](skills/supergood-mcp/SKILL.md) | I already have access. Help me connect my workspace and list integration names without running anything. |
+| [portal-to-api](skills/portal-to-api/SKILL.md) | Can an agent collect original documents that the supplier portal leaves out of its export? |
+| [does-it-have-an-api](skills/does-it-have-an-api/SKILL.md) | Does this application have an official API for the action we need? |
+| [replace-browser-automation-with-apis](skills/replace-browser-automation-with-apis/SKILL.md) | Our voice agent keeps callers waiting while a browser checks availability. Would an API help? |
+| [plan-missing-api-writes](skills/plan-missing-api-writes/SKILL.md) | Our app reads orders through the official API. How can we attach documents without leaving the app? |
+| [desktop-app-to-api](skills/desktop-app-to-api/SKILL.md) | Can we look up a balance in a Windows app we access through a remote desktop? |
 
-You can assess a task or [apply for access](https://supergood.ai/auth.md) without an account. Applying requires a human work email and a specific use case. The applicant confirms their email and Supergood reviews the request.
+### Work in a specific system
+
+| Skill | Try asking |
+| --- | --- |
+| [property-management-to-api](skills/property-management-to-api/SKILL.md) | Can a leasing agent book a showing while a prospective tenant is on the phone? |
+| [utility-portal-to-api](skills/utility-portal-to-api/SKILL.md) | Can an agent collect utility bills across sites and flag missing statements? |
+| [ehr-to-api](skills/ehr-to-api/SKILL.md) | How could we check whether a referral packet is complete in our EHR? |
+| [erp-to-api](skills/erp-to-api/SKILL.md) | Can we update one shipment in our ERP without closing the entire order? |
+| [carrier-portal-to-api](skills/carrier-portal-to-api/SKILL.md) | Can we compare insurance quotes from carrier portals without binding coverage? |
+| [case-management-to-api](skills/case-management-to-api/SKILL.md) | Can we sync attachments to the right legal matter while preserving access restrictions? |
+| [tax-portal-to-api](skills/tax-portal-to-api/SKILL.md) | Can an agent check filing status across the tax accounts we manage? |
+| [construction-management-to-api](skills/construction-management-to-api/SKILL.md) | How can we sync approved change orders without counting a revision twice? |
+
+### Apply and connect
+
+| Skill | Try asking |
+| --- | --- |
+| [request-access](skills/request-access/SKILL.md) | Help me apply for Supergood. Show me the request before you send anything. |
+| [supergood-mcp](skills/supergood-mcp/SKILL.md) | Help me connect my approved workspace to my MCP client. |
+| [find-integration](skills/find-integration/SKILL.md) | Which tools in our workspace can retrieve invoices? Show the inputs without running them. |
+
+To [apply for access](https://supergood.ai/auth.md), provide your work email, the exact application name and the action you want to automate. Review the details before authorizing submission. Confirm your email and wait for approval before connecting. You can apply while Report Card research is pending.
 
 ## Installation
 
@@ -46,10 +74,10 @@ git clone https://github.com/supergoodsystems/supergood-plugins.git ~/.cursor/pl
 
 ### Individual skills
 
-To install a single skill without configuring MCP, choose a name from the table above.
+To install a single skill without configuring MCP, choose any skill name above.
 
 ```sh
-npx skills add supergoodsystems/supergood-plugins --skill replace-browser-automation-with-apis
+npx skills add supergoodsystems/supergood-plugins --skill portal-to-api
 ```
 
 ## Connect Supergood MCP

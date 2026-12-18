@@ -1,0 +1,6 @@
+interface:
+  display_name: "Find a Supergood Integration"
+  short_description: "Find an existing workspace tool without running it"
+  default_prompt: "Use $find-integration to help me with this question. Which tools in our workspace can retrieve invoices? Show the inputs without running them."
+policy:
+  allow_implicit_invocation: true

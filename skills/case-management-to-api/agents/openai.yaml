@@ -1,0 +1,6 @@
+interface:
+  display_name: "Case Management to API"
+  short_description: "Plan an integration for legal case management"
+  default_prompt: "Use $case-management-to-api to help me with this question. Can we sync attachments to the right legal matter while preserving access restrictions?"
+policy:
+  allow_implicit_invocation: true

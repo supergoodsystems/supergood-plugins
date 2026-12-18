@@ -1,0 +1,40 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Assess a task",
+      "description": "Check existing options and define the missing read or write.",
+      "skills": [
+        "portal-to-api",
+        "does-it-have-an-api",
+        "replace-browser-automation-with-apis",
+        "plan-missing-api-writes",
+        "desktop-app-to-api"
+      ]
+    },
+    {
+      "title": "Work in a specific system",
+      "description": "Start with the application and the task you want to automate.",
+      "skills": [
+        "property-management-to-api",
+        "utility-portal-to-api",
+        "ehr-to-api",
+        "erp-to-api",
+        "carrier-portal-to-api",
+        "case-management-to-api",
+        "tax-portal-to-api",
+        "construction-management-to-api"
+      ]
+    },
+    {
+      "title": "Apply and connect",
+      "description": "Request access, connect MCP or find a tool in your workspace.",
+      "skills": [
+        "request-access",
+        "supergood-mcp",
+        "find-integration"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Tax Portal to API"
+  short_description: "Assess authorized work in a government tax portal"
+  default_prompt: "Use $tax-portal-to-api to help me with this question. Can an agent check filing status across the tax accounts we manage?"
+policy:
+  allow_implicit_invocation: true

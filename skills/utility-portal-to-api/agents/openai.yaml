@@ -1,0 +1,6 @@
+interface:
+  display_name: "Utility Portal to API"
+  short_description: "Plan a read or write in a utility portal"
+  default_prompt: "Use $utility-portal-to-api to help me with this question. Can an agent collect utility bills across sites and flag missing statements?"
+policy:
+  allow_implicit_invocation: true

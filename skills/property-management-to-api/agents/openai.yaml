@@ -1,0 +1,6 @@
+interface:
+  display_name: "Property Management to API"
+  short_description: "Assess a task in a property management system"
+  default_prompt: "Use $property-management-to-api to help me with this question. Can a leasing agent book a showing while a prospective tenant is on the phone?"
+policy:
+  allow_implicit_invocation: true

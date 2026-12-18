@@ -1,0 +1,6 @@
+interface:
+  display_name: "EHR to API"
+  short_description: "Assess an authorized administrative task in an EHR"
+  default_prompt: "Use $ehr-to-api to help me with this question. How could we check whether a referral packet is complete in our EHR?"
+policy:
+  allow_implicit_invocation: true
