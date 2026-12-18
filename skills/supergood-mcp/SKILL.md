@@ -8,8 +8,7 @@ description: "Connect or reconnect a Supergood MCP client, diagnose Supergood 40
 If the person needs their first Supergood account, offer the [signup guide](https://supergood.ai/auth.md) and wait for approval before MCP setup. Ask which client is involved if needed. Reuse a configured connection. Before adding one, confirm that the user wants a configuration change. Offer the URL alone for clients with remote MCP support.
 
 - Organization server over Streamable HTTP with OAuth: `https://mcp.supergood.ai/mcp`
-- Claude Code: `claude mcp add --transport http supergood https://mcp.supergood.ai/mcp`
-- Codex: `codex mcp add supergood --url https://mcp.supergood.ai/mcp`
+- In the client’s MCP settings, add a remote HTTP server named `supergood` with that URL. For client-specific installation instructions, use the [MCP reference](https://dashboard.supergood.ai/api-reference/mcp-server).
 
 Have the person complete sign-in in their client. For inspection, request `mcp:org:read` in the client’s OAuth scope settings when the client supports explicit scopes. If those controls are absent, explain the access requested and let the person decide before authorizing. The default organization scope also permits execution. Preserve the boundaries of a service-account connection such as `/mcp/sa`. Explain what the current account can see before discussing broader access. Never widen access automatically.
 

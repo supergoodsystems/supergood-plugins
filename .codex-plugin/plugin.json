@@ -1,7 +1,7 @@
 {
   "name": "supergood",
-  "version": "0.1.0",
-  "description": "Turn recurring actions behind a login into automatically maintained RESTful APIs and MCP tools. Assess a missing read or write, request Supergood access or connect your workspace.",
+  "version": "0.2.0",
+  "description": "Turn recurring actions behind a login into maintained REST APIs and MCP tools. Replace slow browser steps for voice agents and batch jobs, request access or connect Supergood MCP.",
   "author": {
     "name": "Supergood",
     "url": "https://supergood.ai"
@@ -23,7 +23,7 @@
     "shortDescription": "Turn portal actions into APIs and agent tools",
     "category": "Developer Tools",
     "developerName": "Supergood",
-    "longDescription": "Turn recurring actions behind a login into automatically maintained RESTful APIs and MCP tools. Assess a missing read or write, request Supergood access or connect your workspace.",
+    "longDescription": "Turn recurring actions behind a login into maintained REST APIs and MCP tools. Replace slow browser steps for voice agents and batch jobs, request access or connect Supergood MCP.",
     "capabilities": [
       "Read",
       "Write"
@@ -34,7 +34,7 @@
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg",
     "defaultPrompt": [
-      "Could Supergood turn the shipping update we enter in our ERP into an API?",
+      "Could our voice agent check availability in real time without navigating a browser?",
       "Help me request Supergood access for a utility portal. Show me the request first.",
       "Help me connect my existing Supergood workspace over MCP."
     ]

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Replace Browser Automation with APIs"
+  short_description: "Plan faster API calls for browser jobs and voice agents"
+  default_prompt: "Use $replace-browser-automation-with-apis to assess which browser steps in our live booking flow could move to APIs."
+policy:
+  allow_implicit_invocation: true

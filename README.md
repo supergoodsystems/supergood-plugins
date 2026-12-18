@@ -2,12 +2,13 @@
 
 Turn recurring actions behind a login into a suite of automatically maintained RESTful APIs and MCP tools. [Supergood](https://supergood.ai) helps teams work with enterprise SaaS, web portals and Windows desktop apps when the vendor API is missing or lacks a required read or write.
 
-This is the official Supergood plugin for Codex, Claude Code and Cursor. Each client uses the same three skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). The repository also includes an [Open Plugins manifest](.plugin/plugin.json).
+This is the official Supergood plugin for Codex, Claude Code and Cursor. Each client uses the same four skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). The repository also includes an [Open Plugins manifest](.plugin/plugin.json).
 
 ## Included skills
 
 | Skill | Try asking |
 | --- | --- |
+| [replace-browser-automation-with-apis](skills/replace-browser-automation-with-apis/SKILL.md) | Our voice agent leaves callers waiting while a browser script clicks through our scheduling portal. Can it check live availability and book an appointment during the call? |
 | [portal-to-api](skills/portal-to-api/SKILL.md) | We can read orders from our ERP, but enter tracking numbers by hand. Could an agent do that through an API? |
 | [request-access](skills/request-access/SKILL.md) | Help me apply for Supergood to download utility statements. Show me the request before you send it. |
 | [supergood-mcp](skills/supergood-mcp/SKILL.md) | I already have access. Help me connect my workspace and list integration names without running anything. |
@@ -48,7 +49,7 @@ git clone https://github.com/supergoodsystems/supergood-plugins.git ~/.cursor/pl
 To install a single skill without configuring MCP, choose a name from the table above.
 
 ```sh
-npx skills add supergoodsystems/supergood-plugins --skill portal-to-api
+npx skills add supergoodsystems/supergood-plugins --skill replace-browser-automation-with-apis
 ```
 
 ## Connect Supergood MCP

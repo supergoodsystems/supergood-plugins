@@ -18,8 +18,8 @@ Replace the sample details with the person’s confirmed information and use the
 ```json
 {
   "work_email": "operator@company.example",
-  "use_case": "Read approved orders from Oracle JDE and write the tracking number back to each order.",
-  "caller": { "kind": "agent", "client": "claude-code", "model": "unknown" },
+  "use_case": "Read approved orders from our ERP and write the tracking number back to each order.",
+  "caller": { "kind": "agent", "client": "example-agent", "model": "unknown" },
   "on_behalf_confirmed": false
 }
 ```

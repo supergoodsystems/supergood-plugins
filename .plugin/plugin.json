@@ -1,7 +1,7 @@
 {
   "name": "supergood",
-  "version": "0.1.0",
-  "description": "Turn recurring actions behind a login into automatically maintained RESTful APIs and MCP tools. Assess a missing read or write, request Supergood access or connect your workspace.",
+  "version": "0.2.0",
+  "description": "Turn recurring actions behind a login into maintained REST APIs and MCP tools. Replace slow browser steps for voice agents and batch jobs, request access or connect Supergood MCP.",
   "author": {
     "name": "Supergood",
     "url": "https://supergood.ai"
