@@ -1,0 +1,21 @@
+{
+  "name": "supergood",
+  "version": "0.1.0",
+  "description": "Turn recurring actions behind a login into automatically maintained RESTful APIs and MCP tools. Assess a missing read or write, request Supergood access or connect your workspace.",
+  "author": {
+    "name": "Supergood",
+    "url": "https://supergood.ai"
+  },
+  "homepage": "https://supergood.ai",
+  "repository": "https://github.com/supergoodsystems/supergood-plugins",
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "rest-api",
+    "enterprise-saas",
+    "web-portals",
+    "desktop-apps"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

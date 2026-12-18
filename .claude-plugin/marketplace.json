@@ -1,0 +1,15 @@
+{
+  "name": "supergood",
+  "owner": {
+    "name": "Supergood"
+  },
+  "description": "Official Supergood plugin marketplace for APIs and MCP tools behind a login.",
+  "plugins": [
+    {
+      "name": "supergood",
+      "source": "./",
+      "description": "Turn recurring actions behind a login into automatically maintained RESTful APIs and MCP tools. Assess a missing read or write, request Supergood access or connect your workspace.",
+      "category": "development"
+    }
+  ]
+}
