@@ -1,6 +1,6 @@
 interface:
   display_name: "Supergood MCP Setup"
-  short_description: "Connect or troubleshoot a Supergood MCP client"
-  default_prompt: "Use $supergood-mcp to help me connect my client to Supergood MCP."
+  short_description: "Explain read-only Supergood MCP setup and errors"
+  default_prompt: "Use $supergood-mcp to explain a read-only connection to Supergood MCP."
 policy:
   allow_implicit_invocation: true
