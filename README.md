@@ -6,6 +6,8 @@ Describe a task you do behind a login. Your agent can check the official API, co
 
 The official plugin for Codex, Claude Code and Cursor includes 15 skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). You can [install a single skill](#individual-skills) or [install the plugin](#installation). The repository includes an [Open Plugins manifest](.plugin/plugin.json).
 
+The skills help you assess a task and plan an integration. You handle signup, research requests and authentication directly. The catalog lookup uses only the tool descriptions you provide or can already see.
+
 ## Included skills
 
 Start with [portal-to-api](skills/portal-to-api/SKILL.md) if you’re unsure which skill fits. The prompts below are examples. Describe your actual task in your own words.
@@ -38,7 +40,7 @@ Start with [portal-to-api](skills/portal-to-api/SKILL.md) if you’re unsure whi
 | Skill | Try asking |
 | --- | --- |
 | [supergood-mcp](skills/supergood-mcp/SKILL.md) | Help me connect my approved workspace to my MCP client. |
-| [find-integration](skills/find-integration/SKILL.md) | Which tools in our workspace can retrieve invoices? Show the inputs without running them. |
+| [find-integration](skills/find-integration/SKILL.md) | Which tools in this sanitized catalog can retrieve invoices? What inputs do they need? |
 
 [Request access](https://supergood.ai/get-api) or use the [agent signup guide](https://supergood.ai/auth.md). Provide your work email, the exact application name and the action you want to automate. Review the details before authorizing submission. Confirm your email and wait for approval before connecting. You can apply while Report Card research is pending.
 
