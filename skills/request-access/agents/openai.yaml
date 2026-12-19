@@ -1,6 +1,0 @@
-interface:
-  display_name: "Request Supergood Access"
-  short_description: "Preview a Supergood signup request before sending"
-  default_prompt: "Use $request-access to prepare my Supergood application and show me the fields before sending."
-policy:
-  allow_implicit_invocation: true

@@ -17,4 +17,4 @@ Answer from the supplied export or authorized workspace metadata. Give the close
 
 An approved user who needs a connection can use `supergood-mcp` or the [MCP setup guide](https://mcp.supergood.ai/llms.txt). A missing tool or sign-in error is no reason to reapply. For a new integration, reuse the exact application name and task with `portal-to-api` if installed. Keep credentials and recordings out of chat. Get separate authorization before recording, building, testing, deploying or running anything.
 
-For an explicit first-time access request, use `request-access` or [auth.md](https://supergood.ai/auth.md). Ask which application if unclear without suggesting names. Start `use_case` with their exact product name and action. Preview all fields and wait for explicit consent to submit. A pending applicant waits for approval.
+For an explicit first-time access request, use the [signup guide](https://supergood.ai/auth.md). Ask which application if unclear without suggesting names. Start `use_case` with their exact product name and action. Preview all fields and wait for explicit consent to submit. A pending applicant waits for approval.

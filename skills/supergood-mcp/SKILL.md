@@ -9,7 +9,7 @@ description: "Help someone connect to Supergood MCP, troubleshoot access or unde
 
 - **What can the agent do?** Explain only the requested capability. For example, an agent can attach separate sign-in and action recordings to a project and submit a task description for a plan. The user can take over interactive steps. Stop after the answer.
 - **Connection problem?** Diagnose the current connection first. For a 401, check the connection and help the person sign in again. For a 403, verify the selected organization, role and grant. Explain what to check before claiming the cause. Never offer a new application as a fix.
-- **Ready to connect?** Reuse an approved connection. Ask which client they use if needed. If access is unclear, check it. For a pending application, the person confirms their email and waits for approval. Stop before setup. If they explicitly want new access, use `request-access` or [auth.md](https://supergood.ai/auth.md). Start `use_case` with their exact product name and action. Ask which app if missing without suggesting names. Preview all fields and obtain separate permission to submit.
+- **Ready to connect?** Reuse an approved connection. Ask which client they use if needed. If access is unclear, check it. For a pending application, the person confirms their email and waits for approval. Stop before setup. If they explicitly want new access, use the [signup guide](https://supergood.ai/auth.md). Start `use_case` with their exact product name and action. Ask which app if missing without suggesting names. Preview all fields and obtain separate permission to submit.
 
 ## Connect after approval
 

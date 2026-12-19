@@ -4,7 +4,7 @@ Describe a task you do behind a login. Your agent can check the official API, co
 
 [Supergood](https://supergood.ai) generates and automatically maintains documented REST APIs and MCP tools for authorized work in enterprise software, web portals and Windows apps.
 
-The official plugin for Codex, Claude Code and Cursor includes 16 skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). You can [install a single skill](#individual-skills) or [install the plugin](#installation). The repository includes an [Open Plugins manifest](.plugin/plugin.json).
+The official plugin for Codex, Claude Code and Cursor includes 15 skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). You can [install a single skill](#individual-skills) or [install the plugin](#installation). The repository includes an [Open Plugins manifest](.plugin/plugin.json).
 
 ## Included skills
 
@@ -33,15 +33,14 @@ Start with [portal-to-api](skills/portal-to-api/SKILL.md) if you’re unsure whi
 | [tax-portal-to-api](skills/tax-portal-to-api/SKILL.md) | Can an agent check filing status across the tax accounts we manage? |
 | [construction-management-to-api](skills/construction-management-to-api/SKILL.md) | How can we sync approved change orders without counting a revision twice? |
 
-### Apply and connect
+### Connect and find tools
 
 | Skill | Try asking |
 | --- | --- |
-| [request-access](skills/request-access/SKILL.md) | Help me apply for Supergood. Show me the request before you send anything. |
 | [supergood-mcp](skills/supergood-mcp/SKILL.md) | Help me connect my approved workspace to my MCP client. |
 | [find-integration](skills/find-integration/SKILL.md) | Which tools in our workspace can retrieve invoices? Show the inputs without running them. |
 
-To [apply for access](https://supergood.ai/auth.md), provide your work email, the exact application name and the action you want to automate. Review the details before authorizing submission. Confirm your email and wait for approval before connecting. You can apply while Report Card research is pending.
+[Request access](https://supergood.ai/get-api) or use the [agent signup guide](https://supergood.ai/auth.md). Provide your work email, the exact application name and the action you want to automate. Review the details before authorizing submission. Confirm your email and wait for approval before connecting. You can apply while Report Card research is pending.
 
 ## Installation
 
@@ -74,7 +73,7 @@ git clone https://github.com/supergoodsystems/supergood-plugins.git ~/.cursor/pl
 
 ### Individual skills
 
-Run the installer from your project. In an agent session, this command can install all 16 skills without prompting. It doesn’t configure MCP.
+Run the installer from your project. In an agent session, this command can install all 15 skills without prompting. It doesn’t configure MCP.
 
 ```sh
 npx skills add supergood.ai
