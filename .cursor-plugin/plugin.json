@@ -1,6 +1,6 @@
 {
   "name": "supergood",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Assess tasks behind a login, check official API coverage and plan missing reads and writes for portals, enterprise software and Windows apps. Request Supergood access or connect an approved workspace through MCP.",
   "author": {
     "name": "Supergood"

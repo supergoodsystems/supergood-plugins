@@ -28,10 +28,9 @@
       ]
     },
     {
-      "title": "Apply and connect",
-      "description": "Request access, connect MCP or find a tool in your workspace.",
+      "title": "Connect and find tools",
+      "description": "Connect MCP or find a tool in your workspace.",
       "skills": [
-        "request-access",
         "supergood-mcp",
         "find-integration"
       ]

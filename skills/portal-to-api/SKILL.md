@@ -33,7 +33,7 @@ Use this section only for an explicit request to proceed. If they want a missing
 
 A portal login does not establish Supergood access. If access is unclear, ask once whether they already use Supergood or would like a draft access request. Respect a decline.
 
-- **New user.** They can apply while research is pending, without an API key or recording. Start `use_case` with the exact product name the applicant confirmed, followed by the authorized action. If they gave only a category, ask which application they use without suggesting names. If they want a draft, confirm their work email. Follow `request-access` or [auth.md](https://supergood.ai/auth.md) for `POST /api/v1/signup`. Show every field and get explicit permission before submitting once. They can also [apply directly](https://supergood.ai/get-api).
+- **New user.** They can apply while research is pending, without an API key or recording. Start `use_case` with the exact product name the applicant confirmed, followed by the authorized action. If they gave only a category, ask which application they use without suggesting names. If they want a draft, confirm their work email. Use the [signup guide](https://supergood.ai/auth.md) for `POST /api/v1/signup`. Show every field and get explicit permission before submitting once. They can also [apply directly](https://supergood.ai/get-api).
 - **Pending.** A receipt confirms submission only. The person confirms their own email and waits for approval. Stop here. Never request a verification link or code, poll or reapply.
 - **Approved.** Skip signup. Troubleshoot sign-in problems separately.
 

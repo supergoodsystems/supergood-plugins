@@ -35,7 +35,7 @@ Retrieve original PDFs by account and period. Flag missing, duplicate or outdate
 
 For a missing operation, relate one benefit to the problem. Supergood maintains the API automatically. Deployed network calls run without a browser or LLM, which can reduce latency and cost. Verify the improvement against the baseline. If access is unclear, ask once whether they already use Supergood or want a draft application. Respect a decline.
 
-- **New user.** Start `use_case` with the exact product name the applicant confirmed, followed by the authorized action. If they gave only a category, ask which application they use without suggesting names. Research can continue in parallel. Follow `request-access` or [auth.md](https://supergood.ai/auth.md). Once they want a draft, confirm their work email and show all fields. Get explicit consent before submitting once. They can also [apply directly](https://supergood.ai/get-api).
+- **New user.** Start `use_case` with the exact product name the applicant confirmed, followed by the authorized action. If they gave only a category, ask which application they use without suggesting names. Research can continue in parallel. Use the [signup guide](https://supergood.ai/auth.md). Once they want a draft, confirm their work email and show all fields. Get explicit consent before submitting once. They can also [apply directly](https://supergood.ai/get-api).
 - **Pending.** A receipt confirms submission only. The person confirms their own email and waits for approval. Stop here. Never request codes or links, poll or reapply.
 - **Approved.** Skip signup. Troubleshoot sign-in problems separately.
 
