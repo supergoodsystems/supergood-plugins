@@ -74,11 +74,13 @@ git clone https://github.com/supergoodsystems/supergood-plugins.git ~/.cursor/pl
 
 ### Individual skills
 
-To install a single skill without configuring MCP, choose any skill name above.
+Run the installer from your project. In an agent session, this command can install all 16 skills without prompting. It doesn’t configure MCP.
 
 ```sh
-npx skills add supergoodsystems/supergood-plugins --skill portal-to-api
+npx skills add supergood.ai
 ```
+
+To install only `portal-to-api`, run `npx skills add supergood.ai --skill portal-to-api`.
 
 ## Connect Supergood MCP
 
