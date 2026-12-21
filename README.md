@@ -99,4 +99,14 @@ codex mcp add supergood --url https://mcp.supergood.ai/mcp
 
 Use the connection for tasks you're authorized to perform. A Supergood connection and a [service account for a target application](https://dashboard.supergood.ai/guides/platform-authentication) serve different purposes. Authorizing MCP alone doesn't approve a vendor sign-in or a live operation.
 
+## License
+
+Copyright 2026 Supergood Systems, Inc.
+
+The skills, documentation, manifests and connection settings in this repository are licensed under the [Apache License, Version 2.0](LICENSE).
+
+Supergood reserves the copyright in the logo artwork in [assets/logo.svg](assets/logo.svg). The artwork is excluded from the Apache license. Section 6 of the license addresses use of the Supergood name and trademarks.
+
+The license covers the plugin files described above. It grants no rights to Supergood’s hosted API or MCP server implementations, Report Card datasets or customer data. The applicable [service terms](https://supergood.ai/terms) govern use of Supergood’s hosted services.
+
 [Dashboard](https://dashboard.supergood.ai) · [MCP reference](https://dashboard.supergood.ai/api-reference/mcp-server) · [Signup guide](https://supergood.ai/auth.md) · [API Report Card](https://supergood.ai/api-report-card) · [Privacy](https://supergood.ai/privacy)
