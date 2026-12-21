@@ -6,7 +6,7 @@ Describe a task you do behind a login. Your agent can check the official API, co
 
 The official plugin for Codex, Claude Code and Cursor includes 15 skills and the hosted [Supergood MCP server](https://mcp.supergood.ai/llms.txt). You can [install a single skill](#individual-skills) or [install the plugin](#installation). The repository includes an [Open Plugins manifest](.plugin/plugin.json).
 
-The skills help you assess a task and plan an integration. You handle signup, research requests and authentication directly. The catalog lookup uses only the tool descriptions you provide or can already see.
+The skills help you assess a task and plan an integration. When public web access is allowed, `does-it-have-an-api` and `portal-to-api` can look up a public product name in the API Report Card. They also work without that lookup. You handle signup, research requests and authentication directly. The catalog lookup uses only the tool descriptions you provide or can already see.
 
 ## Included skills
 
@@ -99,4 +99,4 @@ codex mcp add supergood --url https://mcp.supergood.ai/mcp
 
 Use the connection for tasks you're authorized to perform. A Supergood connection and a [service account for a target application](https://dashboard.supergood.ai/guides/platform-authentication) serve different purposes. Authorizing MCP alone doesn't approve a vendor sign-in or a live operation.
 
-[Dashboard](https://dashboard.supergood.ai) · [MCP reference](https://dashboard.supergood.ai/api-reference/mcp-server) · [Signup guide](https://supergood.ai/auth.md) · [API Report Card](https://supergood.ai/api-report-card)
+[Dashboard](https://dashboard.supergood.ai) · [MCP reference](https://dashboard.supergood.ai/api-reference/mcp-server) · [Signup guide](https://supergood.ai/auth.md) · [API Report Card](https://supergood.ai/api-report-card) · [Privacy](https://supergood.ai/privacy)
