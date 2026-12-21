@@ -1,6 +1,6 @@
 interface:
   display_name: "Does It Have an API?"
-  short_description: "Check API coverage and explain research options"
-  default_prompt: "Use $does-it-have-an-api to help me with this question. Does this application have an official API for the action we need?"
+  short_description: "Check official API coverage for a specific action"
+  default_prompt: "Use $does-it-have-an-api to check whether [product] has an official API for [action]."
 policy:
   allow_implicit_invocation: true

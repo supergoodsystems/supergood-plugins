@@ -1,6 +1,6 @@
 interface:
   display_name: "Portal to API"
-  short_description: "Assess an API or tool for a task behind a login"
-  default_prompt: "Use $portal-to-api to scope an API for the task I do in our portal."
+  short_description: "Assess portal tasks and scope missing operations"
+  default_prompt: "Use $portal-to-api to assess whether the task I do in our portal can be automated."
 policy:
   allow_implicit_invocation: true
