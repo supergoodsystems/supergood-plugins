@@ -36,9 +36,15 @@ For a confirmed missing write, define the smallest call that closes the gap. Kee
 
 > Our automation gets shipments from the official API, but someone still copies tracking numbers into the portal. Can it finish the job on its own?
 
-Check for a native tracking write, import or connector. If the vendor confirms that none of these supports the update and automation is authorized, propose a `set_tracking(shipment_ref, tracking_number, expected_version)` API after dispatch approval. Confirm the value via the official lookup. Route conflicts for review.
+Check for a native tracking write, import or connector. If the vendor confirms in writing that none of these supports the update and automation is authorized, propose a `set_tracking(shipment_ref, tracking_number, expected_version, request_ref)` API after dispatch approval. Confirm the value via the official lookup. Route conflicts for review.
 
-After a timeout, allow for delayed updates. A local reference alone cannot prevent duplicates. Keep uncertain writes pending.
+After a timeout, allow for delayed updates. A local reference alone cannot prevent duplicates. Keep uncertain writes pending. Retry only with current approval and either definitive failure or confirmed duplicate protection.
+
+## Workflow checks
+
+**Recheck approval.** Tie approval to the record, proposed values and relevant source revision. If the record changes before submission, pause and show the changed fields to the approver. Get a fresh decision. Use a conditional update when available and route conflicts to review.
+
+**Verify a delayed result.** On a timed-out change, check the original reference, target record and requested value. A receipt for another record proves nothing. Wait for delayed visibility within the agreed review window. Resume the job once after a match, without resubmitting. Escalate any unresolved outcome for review.
 
 ## What to recommend
 
