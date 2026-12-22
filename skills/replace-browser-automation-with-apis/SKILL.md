@@ -29,13 +29,17 @@ For a confirmed gap, propose a direct read or write, its inputs, result and succ
 
 > Our voice agent leaves callers waiting while a browser script clicks through our scheduling portal. Can it check live availability and book an appointment during the call?
 
-Check native availability and booking separately. If the vendor confirms both are missing and automation is permitted, propose `list_slots(location, date)` returning current times and slot IDs, then `book_slot(slot_id, request_ref)` after caller confirmation. Verify the booking before announcing success or retrying. Compare caller wait times, including slow calls.
+Check native availability and booking separately. If the vendor confirms in writing both are missing and automation is permitted, propose `list_slots(location, date)` returning current times and slot IDs, then `book_slot(slot_id, request_ref)` after caller confirmation. Verify the booking before announcing success. If the outcome is unclear, keep the request pending for review. Retry only with valid approval and either definitive failure or confirmed duplicate protection. Compare caller wait times, including slow calls.
 
 ### Example · nightly bill downloads
 
 > Our nightly browser automation job downloads 800 utility bills. It’s slow, expensive and breaks silently. Can we stop babysitting it and still get every PDF?
 
-Check for a native batch export first. If the utility confirms no native option supplies the original PDFs and retrieval is authorized, propose a download by account and period. Flag missing, duplicate or outdated bills. Compare cost per verified PDF, including failed attempts and repair time.
+Check for a native batch export first. If the utility confirms in writing no native option supplies the original PDFs and retrieval is authorized, propose a download by account and period. Flag missing, duplicate or outdated bills. Compare cost per verified PDF, including failed attempts and repair time.
+
+## Workflow checks
+
+**Compare verified results.** Compare equal authorized reads against the same point-in-time reference. Count each expected result once. Separate missing, stale and incorrect outputs without double-counting. Divide verified current results by expectations and report repair time separately. Investigate residual misses before recommending a switch.
 
 ## What to recommend
 
